@@ -16,30 +16,30 @@
 
 ---
 
-## 📌 Sobre
+## Sobre
 
 Esta organização reúne os repositórios criados ao longo do curso técnico de **Desenvolvimento de Sistemas** no SENAI: exercícios de aula, atividades avaliativas e projetos maiores. Os projetos estão separados por área abaixo.
 
 ---
 
-## 🗂️ Projetos
+## Projetos
 
-### 🚀 Projetos em destaque
+### Projetos em destaque
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [menu-project](https://github.com/senai-cortex/menu-project) | **Kurohana Sushi House**: cardápio digital com visual vintage, busca, filtros e painel admin para editar os itens (import/export JSON). Inclui PRD e diagramas UML. | HTML · CSS · JavaScript |
-| [aula1_saep](https://github.com/senai-cortex/aula1_saep) | **Controle de reposição**: sistema web com painel, funcionários e pedidos. Inclui caso de uso, DER e script SQL (preparação para o SAEP). | Python · Flask · SQL |
+| [aula1_saep](https://github.com/senai-cortex/aula1_saep) | **Controle de reposição de medicamentos**: sistema web com painel, funcionários e pedidos. Inclui caso de uso, DER e script SQL (preparação para o SAEP). | Python · Flask · SQL |
 
-### 🌐 Desenvolvimento Web (Front-end)
+### Desenvolvimento Web (Front-end)
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [PA_2026_SENAI](https://github.com/senai-cortex/PA_2026_SENAI) | Coletânea das atividades de aula de 2026: páginas, calculadora em JS (procedural e OO), réplica de tela, refatoração de código e página de login. | HTML · CSS · JavaScript |
 | [atividade_3_layout_com_diva](https://github.com/senai-cortex/atividade_3_layout_com_diva) | Exercício 3: seis layouts diferentes montados com `div`s e CSS. | HTML · CSS |
-| [atividade_2_site_do_gremio](https://github.com/senai-cortex/atividade_2_site_do_gremio) | Site temático de corridas automotivas (Le Mans, Nürburgring), com galeria e lightbox. *(fork)* | HTML · CSS · JavaScript |
+| [atividade-2-site-de-carros](https://github.com/senai-cortex/atividade-2-site-de-carros) | Site de carros e corridas de endurance (Le Mans, Nürburgring) com modelo 3D, feito a partir do site do Grêmio do professor. | HTML · CSS · JavaScript |
 
-### 🔌 IoT / Arduino
+### IoT / Arduino
 
 Práticas simuladas no **Tinkercad** — cada repositório tem o código `.ino`, uma imagem do circuito e o link da simulação.
 
@@ -51,7 +51,7 @@ Práticas simuladas no **Tinkercad** — cada repositório tem o código `.ino`,
 
 ---
 
-## 🧭 Como os repositórios estão organizados
+## Como os repositórios estão organizados
 
 Cada repositório tem **tópicos** que permitem filtrar por área:
 
@@ -63,6 +63,6 @@ Cada repositório tem **tópicos** que permitem filtrar por área:
 
 <div align="center">
 
-*Feito durante o curso Técnico em Desenvolvimento de Sistemas — SENAI* 🎓
+*Feito durante o curso Técnico em Desenvolvimento de Sistemas — SENAI*
 
 </div>
